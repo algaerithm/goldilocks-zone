@@ -2,6 +2,10 @@
 __pycache__/
 *.py[codz]
 *$py.class
+.venv/
+*.pyc
+db.sqlite3
+.env
 
 # C extensions
 *.so
